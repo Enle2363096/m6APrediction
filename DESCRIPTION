@@ -1,0 +1,12 @@
+Package: m6APrediction
+Title: Title: m6A Site Prediction using Machine Learning
+Version: 1.0.0
+Authors@R: 
+    person("Enle", "Zhou", , "Enle.Zhou@example.com", role = c("aut", "cre"))
+Description: This package provides functions for predicting m6A modification sites from genomic features using a pre-trained random forest model.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: randomForest
+Depends: R (>= 3.5.0)
